@@ -1,6 +1,6 @@
 /*
  * Hybrid RSA+AES Project
- * Author: Your Name, 2026
+ * Author: satotaku-dev, 2026
  *
  * License: MIT License
  *
